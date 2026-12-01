@@ -1,0 +1,108 @@
+/* Wygenerowane z tokens/glass.json. Nie edytuj ręcznie: npm run build. */
+
+@theme static {
+  --color-surface-page: #f5f5f7;
+  --color-surface-card: #ffffff;
+  --color-surface-sunken: #ebebf0;
+  --color-fg: #1d1d1f;
+  --color-fg-muted: #58585d;
+  --color-fg-faint: #86868b;
+  --color-border: #d2d2d7;
+  --color-border-strong: #86868b;
+  --color-brand: #0071e3;
+  --color-brand-soft: #e5f1fd;
+  --color-brand-ink: #004a99;
+  --color-on-brand: #ffffff;
+  --color-focus: #0071e3;
+  --color-overlay: #ffffffb8;
+  --color-warning: #9a5b00;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --radius-control: 12px;
+  --radius-control-lg: 20px;
+  --radius-xl: 28px;
+  --shadow-sm: 0px 1px 2px 0px #0000000f, 0px 2px 6px 0px #0000000a;
+  --shadow-md: 0px 1px 2px 0px #0000000f, 0px 4px 12px 0px #00000014, 0px 8px 24px 0px #0000000d;
+  --shadow-lg: 0px 2px 4px 0px #0000000f, 0px 12px 32px 0px #0000001f, 0px 24px 64px 0px #00000014;
+  --shadow-inset: inset 0px 1px 2px 0px #0000001a;
+  --shadow-glow: 0px 0px 12px 0px #0071e366;
+  --blur-surface: 20px;
+  --blur-overlay: 40px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", Inter, system-ui, sans-serif;
+  --ease-standard: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+:root {
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 360ms;
+  --spring-stiffness: 400;
+  --spring-damping: 30;
+  --spring-mass: 1;
+  --gradient-accent: linear-gradient(135deg, #0071e3 0%, #5ac8fa 100%);
+  --gradient-edge: linear-gradient(135deg, #ff6a3d 0%, #af52de 55%, #0071e3 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-surface-page: #000000;
+    --color-surface-card: #1c1c1e;
+    --color-surface-sunken: #2c2c2e;
+    --color-fg: #f5f5f7;
+    --color-fg-muted: #aeaeb2;
+    --color-fg-faint: #8e8e93;
+    --color-border: #38383a;
+    --color-border-strong: #8e8e93;
+    --color-brand: #0071e3;
+    --color-brand-soft: #0b2a4a;
+    --color-brand-ink: #8cc4ff;
+    --color-on-brand: #ffffff;
+    --color-focus: #409cff;
+    --color-overlay: #1c1c1eb8;
+    --color-warning: #ffb86b;
+    --shadow-sm: 0px 1px 2px 0px #00000066, 0px 0px 0px 1px #ffffff14;
+    --shadow-md: 0px 1px 2px 0px #00000080, 0px 8px 24px 0px #00000066, 0px 0px 0px 1px #ffffff14;
+    --shadow-lg: 0px 2px 4px 0px #00000099, 0px 16px 40px 0px #00000099, 0px 0px 0px 1px #ffffff1f;
+    --shadow-inset: inset 0px 1px 3px 0px #00000099;
+    --shadow-glow: 0px 0px 12px 0px #409cff66;
+    --gradient-accent: linear-gradient(135deg, #0a84ff 0%, #64d2ff 100%);
+    --gradient-edge: linear-gradient(135deg, #ff8a6b 0%, #bf5af2 55%, #0a84ff 100%);
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-surface-page: #000000;
+  --color-surface-card: #1c1c1e;
+  --color-surface-sunken: #2c2c2e;
+  --color-fg: #f5f5f7;
+  --color-fg-muted: #aeaeb2;
+  --color-fg-faint: #8e8e93;
+  --color-border: #38383a;
+  --color-border-strong: #8e8e93;
+  --color-brand: #0071e3;
+  --color-brand-soft: #0b2a4a;
+  --color-brand-ink: #8cc4ff;
+  --color-on-brand: #ffffff;
+  --color-focus: #409cff;
+  --color-overlay: #1c1c1eb8;
+  --color-warning: #ffb86b;
+  --shadow-sm: 0px 1px 2px 0px #00000066, 0px 0px 0px 1px #ffffff14;
+  --shadow-md: 0px 1px 2px 0px #00000080, 0px 8px 24px 0px #00000066, 0px 0px 0px 1px #ffffff14;
+  --shadow-lg: 0px 2px 4px 0px #00000099, 0px 16px 40px 0px #00000099, 0px 0px 0px 1px #ffffff1f;
+  --shadow-inset: inset 0px 1px 3px 0px #00000099;
+  --shadow-glow: 0px 0px 12px 0px #409cff66;
+  --gradient-accent: linear-gradient(135deg, #0a84ff 0%, #64d2ff 100%);
+  --gradient-edge: linear-gradient(135deg, #ff8a6b 0%, #bf5af2 55%, #0a84ff 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

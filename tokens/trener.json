@@ -1,0 +1,19 @@
+{
+  "$description": "Motyw Trener skal. Wartości jasne w $value, ciemne w $extensions.maciek.dark. Tylko tokeny semantyczne wspólne dla wszystkich aplikacji; tokeny domenowe (hit, miss, wood...) zostają w aplikacji.",
+  "color": {
+    "$type": "color",
+    "surface-page": { "$value": "#f5f3ef", "$extensions": { "maciek": { "dark": "#121211" } } },
+    "surface-card": { "$value": "#ffffff", "$extensions": { "maciek": { "dark": "#1c1c1a" } } },
+    "surface-sunken": { "$value": "#eeebe5", "$extensions": { "maciek": { "dark": "#262522" } } },
+    "fg": { "$value": "#1d1c1a", "$extensions": { "maciek": { "dark": "#ecebe6" } } },
+    "fg-muted": { "$value": "#6c6a64", "$extensions": { "maciek": { "dark": "#a3a098" } } },
+    "fg-faint": { "$value": "#a19e96", "$extensions": { "maciek": { "dark": "#6f6c66" } } },
+    "border": { "$value": "#dcd8cf", "$extensions": { "maciek": { "dark": "#34332f" } } },
+    "border-strong": { "$value": "#8f8b82", "$extensions": { "maciek": { "dark": "#77746c" } } },
+    "brand": { "$value": "#d97a22", "$extensions": { "maciek": { "dark": "#ec9445" } } },
+    "brand-soft": { "$value": "#fbe8d4", "$extensions": { "maciek": { "dark": "#3b2814" } } },
+    "brand-ink": { "$value": "#7a3d05", "$extensions": { "maciek": { "dark": "#f7c995" } } },
+    "on-brand": { "$value": "#1a1006", "$extensions": { "maciek": { "dark": "#1a1006" } } }
+  },
+  "radius": { "$type": "dimension", "$value": { "value": 14, "unit": "px" } }
+}

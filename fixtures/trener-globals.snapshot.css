@@ -1,0 +1,157 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Jak w prototypie: domyślnie motyw systemu, data-theme="light" | "dark" na <html> go wymusza. */
+@custom-variant dark {
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]), :root:not([data-theme="light"]) *) {
+      @slot;
+    }
+  }
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+}
+
+/* Tokeny semantyczne (tryb jasny). Klasy: bg-surface-card, text-fg-muted, text-hit, bg-brand…
+   static: Tailwind domyślnie pomija nieużywane zmienne, a zmienne shadcn i style inline czytają je przez var(). */
+@theme static {
+  --color-surface-page: #f5f3ef;
+  --color-surface-card: #ffffff;
+  --color-surface-sunken: #eeebe5;
+
+  --color-fg: #1d1c1a;
+  --color-fg-muted: #6c6a64;
+  --color-fg-faint: #a19e96;
+
+  --color-border: #dcd8cf;
+  --color-border-strong: #8f8b82;
+
+  --color-brand: #d97a22;
+  --color-brand-soft: #fbe8d4;
+  --color-brand-ink: #7a3d05;
+  --color-on-brand: #1a1006;
+
+  --color-expected: #d97a22;
+  --color-hit: #1e864a;
+  --color-miss: #c8372d;
+  --color-uncertain: #a16c00;
+  --color-skipped: #767670;
+  --color-extra: #8b45c7;
+  --color-on-result: #ffffff;
+
+  --color-wood: #f1ebe0;
+  --color-inlay: #d8cfbf;
+}
+
+:root {
+  @variant dark {
+    --color-surface-page: #121211;
+    --color-surface-card: #1c1c1a;
+    --color-surface-sunken: #262522;
+
+    --color-fg: #ecebe6;
+    --color-fg-muted: #a3a098;
+    --color-fg-faint: #6f6c66;
+
+    --color-border: #34332f;
+    --color-border-strong: #77746c;
+
+    --color-brand: #ec9445;
+    --color-brand-soft: #3b2814;
+    --color-brand-ink: #f7c995;
+    --color-on-brand: #1a1006;
+
+    --color-expected: #ec9445;
+    --color-hit: #3fbf74;
+    --color-miss: #ff6b5e;
+    --color-uncertain: #e0a62c;
+    --color-skipped: #8d8d86;
+    --color-extra: #c48bff;
+    --color-on-result: #10110f;
+
+    --color-wood: #221f1b;
+    --color-inlay: #3a352d;
+  }
+}
+
+/* Zmienne shadcn nie mają własnych kolorów, tylko wskazują na tokeny powyżej. */
+:root {
+  --background: var(--color-surface-page);
+  --foreground: var(--color-fg);
+  --card: var(--color-surface-card);
+  --card-foreground: var(--color-fg);
+  --popover: var(--color-surface-card);
+  --popover-foreground: var(--color-fg);
+  --primary: var(--color-brand);
+  --primary-foreground: var(--color-on-brand);
+  --secondary: var(--color-surface-sunken);
+  --secondary-foreground: var(--color-fg);
+  --muted: var(--color-surface-sunken);
+  --muted-foreground: var(--color-fg-muted);
+  --accent: var(--color-brand-soft);
+  --accent-foreground: var(--color-brand-ink);
+  --destructive: var(--color-miss);
+  --border: var(--color-border);
+  --input: var(--color-border-strong);
+  --ring: var(--color-brand);
+  --radius: 14px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Wspólny kontener treści i nagłówka na każdej stronie. Jedyne miejsce z max-width i gutterem strony.
+   :root podbija specyficzność ponad resety `.v2-root *` i `.lk-root *` (content-box / border-box),
+   żeby szerokość była identyczna na Starcie, ćwiczeniu i lekcjach. */
+:root {
+  --page-max: 1280px;
+  --page-gutter: 32px;
+}
+:root .page-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--page-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  /* font-sans na body, bo layout.tsx definiuje --font-geist-sans na <body>, nie na <html>. */
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}

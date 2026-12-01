@@ -1,0 +1,59 @@
+{
+  "name": "@maciek/ds",
+  "version": "0.1.0",
+  "description": "Mały design system: tokeny w JSON (DTCG) i ich wyjścia dla web i iOS.",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest",
+    "check:addresses": "node scripts/check-no-private-addresses.mjs",
+    "check:dist": "npm run build && git diff --exit-code -- dist",
+    "typecheck": "npm run typecheck -w web",
+    "lint": "npm run lint -w web",
+    "test:web": "npm test -w web -- --run",
+    "build-storybook": "npm run build-storybook -w web"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@vercel/functions": "^3.11.3",
+    "style-dictionary": "^5.8.0",
+    "vitest": "^5.1.1"
+  },
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./web/src/index.ts",
+      "default": "./web/src/index.ts"
+    },
+    "./utils": {
+      "types": "./web/src/utils.ts",
+      "default": "./web/src/utils.ts"
+    },
+    "./css/*.css": "./dist/css/*.css"
+  },
+  "workspaces": [
+    "web"
+  ],
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "motion": "^14.14.0",
+    "radix-ui": "^1.8.1",
+    "tailwind-merge": "^3.0.0"
+  },
+  "files": [
+    "dist/css",
+    "web/src"
+  ],
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}

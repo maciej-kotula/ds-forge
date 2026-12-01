@@ -1,0 +1,49 @@
+/* Wygenerowane z tokens/trener.json (wariant zawężony do motywu trener). Nie edytuj ręcznie: npm run build. */
+
+:root[data-ds-theme="trener"] {
+  --color-surface-page: #f5f3ef;
+  --color-surface-card: #ffffff;
+  --color-surface-sunken: #eeebe5;
+  --color-fg: #1d1c1a;
+  --color-fg-muted: #6c6a64;
+  --color-fg-faint: #a19e96;
+  --color-border: #dcd8cf;
+  --color-border-strong: #8f8b82;
+  --color-brand: #d97a22;
+  --color-brand-soft: #fbe8d4;
+  --color-brand-ink: #7a3d05;
+  --color-on-brand: #1a1006;
+  --radius: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-ds-theme="trener"]:not([data-theme="light"]) {
+    --color-surface-page: #121211;
+    --color-surface-card: #1c1c1a;
+    --color-surface-sunken: #262522;
+    --color-fg: #ecebe6;
+    --color-fg-muted: #a3a098;
+    --color-fg-faint: #6f6c66;
+    --color-border: #34332f;
+    --color-border-strong: #77746c;
+    --color-brand: #ec9445;
+    --color-brand-soft: #3b2814;
+    --color-brand-ink: #f7c995;
+    --color-on-brand: #1a1006;
+  }
+}
+
+:root[data-ds-theme="trener"][data-theme="dark"] {
+  --color-surface-page: #121211;
+  --color-surface-card: #1c1c1a;
+  --color-surface-sunken: #262522;
+  --color-fg: #ecebe6;
+  --color-fg-muted: #a3a098;
+  --color-fg-faint: #6f6c66;
+  --color-border: #34332f;
+  --color-border-strong: #77746c;
+  --color-brand: #ec9445;
+  --color-brand-soft: #3b2814;
+  --color-brand-ink: #f7c995;
+  --color-on-brand: #1a1006;
+}

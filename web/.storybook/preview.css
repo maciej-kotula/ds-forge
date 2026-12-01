@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "../../dist/css/glass.css";
+/* Motywy zawężone do [data-ds-theme]: ładowane po bazowym glass, wygrywają specyficznością. */
+@import "../../dist/css/t3d.scoped.css";
+@source "../src";
+
+@layer base {
+  body {
+    background: var(--color-surface-page);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+}

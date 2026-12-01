@@ -1,0 +1,114 @@
+/* Wygenerowane z tokens/t3d.json (wariant zawężony do motywu t3d). Nie edytuj ręcznie: npm run build. */
+
+:root[data-ds-theme="t3d"] {
+  --color-surface-page: #f2f4f9;
+  --color-surface-card: #ffffff;
+  --color-surface-sunken: #e3e7ef;
+  --color-fg: #12151c;
+  --color-fg-muted: #4f5663;
+  --color-fg-faint: #6b7280;
+  --color-border: #12151c0f;
+  --color-border-strong: #7c8494;
+  --color-brand: #0b7a55;
+  --color-brand-soft: #dcf0e7;
+  --color-brand-ink: #075a3f;
+  --color-on-brand: #ffffff;
+  --color-focus: #2f7bef;
+  --color-overlay: #ffffffd1;
+  --color-danger: #d93b26;
+  --color-on-danger: #ffffff;
+  --color-accent: #7b4df0;
+  --color-warning: #a35a00;
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 34px;
+  --radius-full: 9999px;
+  --radius-control: 9999px;
+  --radius-control-lg: 9999px;
+  --shadow-sm: 0px 1px 2px 0px #1e28500d, 0px 2px 6px 0px #1e28500a;
+  --shadow-md: 0px 1px 2px 0px #1e285014, 0px 6px 16px 0px #1e285014;
+  --shadow-lg: 0px 2px 4px 0px #1e28500f, 0px 12px 32px 0px #1e285029, 0px 24px 56px 0px #1e285014;
+  --shadow-inset: inset 0px 4px 11px 0px #3c388c3d, inset 0px -2px 4px 0px #fffffff2, inset 0px 0px 0px 1px #3c388c14, 0px 1px 0px 0px #ffffffe6;
+  --shadow-glow: 0px 0px 12px 0px #7b4df0;
+  --blur-surface: 20px;
+  --blur-overlay: 40px;
+  --font-sans: "Hanken Grotesk", -apple-system, system-ui, sans-serif;
+  --font-display: Unbounded, "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 360ms;
+  --ease-standard: cubic-bezier(0.32, 0.72, 0, 1);
+  --spring-stiffness: 400;
+  --spring-damping: 30;
+  --spring-mass: 1;
+  --gradient-accent: linear-gradient(135deg, #2f7bef 0%, #7b4df0 100%);
+  --gradient-edge: linear-gradient(135deg, #e8613f 0%, #7b4df0 55%, #2f7bef 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-ds-theme="t3d"]:not([data-theme="light"]) {
+    --color-surface-page: #0e1116;
+    --color-surface-card: #171a20;
+    --color-surface-sunken: #1f232a;
+    --color-fg: #f4f6fa;
+    --color-fg-muted: #aab1bf;
+    --color-fg-faint: #8a92a2;
+    --color-border: #ffffff17;
+    --color-border-strong: #6b7384;
+    --color-brand: #00f0a8;
+    --color-brand-soft: #0a2a22;
+    --color-brand-ink: #00f0a8;
+    --color-on-brand: #04140d;
+    --color-focus: #5aa2ff;
+    --color-overlay: #12151bd1;
+    --color-danger: #ff6b57;
+    --color-on-danger: #2b0a05;
+    --color-accent: #a66bff;
+    --color-warning: #ffb86b;
+    --shadow-sm: 0px 1px 2px 0px #00000099, 0px 0px 0px 1px #ffffff17;
+    --shadow-md: 0px 1px 2px 0px #000000b3, 0px 8px 24px 0px #00000080, 0px 0px 0px 1px #ffffff17;
+    --shadow-lg: 0px 2px 4px 0px #000000b3, 0px 12px 32px 0px #00000080, 0px 0px 0px 1px #ffffff1f;
+    --shadow-inset: inset 0px 3px 9px 0px #00000080, inset 0px 0px 0px 1px #0000002e, inset 0px -2px 4px 0px #ffffff0d, 0px 1px 0px 0px #ffffff0f;
+    --shadow-glow: 0px 0px 12px 0px #a66bff;
+    --gradient-accent: linear-gradient(135deg, #5aa2ff 0%, #a66bff 100%);
+    --gradient-edge: linear-gradient(135deg, #ff8a6b 0%, #a66bff 55%, #5aa2ff 100%);
+  }
+}
+
+:root[data-ds-theme="t3d"][data-theme="dark"] {
+  --color-surface-page: #0e1116;
+  --color-surface-card: #171a20;
+  --color-surface-sunken: #1f232a;
+  --color-fg: #f4f6fa;
+  --color-fg-muted: #aab1bf;
+  --color-fg-faint: #8a92a2;
+  --color-border: #ffffff17;
+  --color-border-strong: #6b7384;
+  --color-brand: #00f0a8;
+  --color-brand-soft: #0a2a22;
+  --color-brand-ink: #00f0a8;
+  --color-on-brand: #04140d;
+  --color-focus: #5aa2ff;
+  --color-overlay: #12151bd1;
+  --color-danger: #ff6b57;
+  --color-on-danger: #2b0a05;
+  --color-accent: #a66bff;
+  --color-warning: #ffb86b;
+  --shadow-sm: 0px 1px 2px 0px #00000099, 0px 0px 0px 1px #ffffff17;
+  --shadow-md: 0px 1px 2px 0px #000000b3, 0px 8px 24px 0px #00000080, 0px 0px 0px 1px #ffffff17;
+  --shadow-lg: 0px 2px 4px 0px #000000b3, 0px 12px 32px 0px #00000080, 0px 0px 0px 1px #ffffff1f;
+  --shadow-inset: inset 0px 3px 9px 0px #00000080, inset 0px 0px 0px 1px #0000002e, inset 0px -2px 4px 0px #ffffff0d, 0px 1px 0px 0px #ffffff0f;
+  --shadow-glow: 0px 0px 12px 0px #a66bff;
+  --gradient-accent: linear-gradient(135deg, #5aa2ff 0%, #a66bff 100%);
+  --gradient-edge: linear-gradient(135deg, #ff8a6b 0%, #a66bff 55%, #5aa2ff 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-ds-theme="t3d"] {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "$description": "Motyw Glass: styl inspirowany Apple (jasne tło, niebieski akcent, wielowarstwowe cienie, rozmycie tła, sprężyny). Jasne wartości w $value, ciemne w $extensions.maciek.dark. To propozycja do oceny w Storybooku; wygląd jest decyzją projektową właściciela.",
+  "color": {
+    "$type": "color",
+    "surface-page": {
+      "$value": "#f5f5f7",
+      "$extensions": {
+        "maciek": {
+          "dark": "#000000"
+        }
+      }
+    },
+    "surface-card": {
+      "$value": "#ffffff",
+      "$extensions": {
+        "maciek": {
+          "dark": "#1c1c1e"
+        }
+      }
+    },
+    "surface-sunken": {
+      "$value": "#ebebf0",
+      "$extensions": {
+        "maciek": {
+          "dark": "#2c2c2e"
+        }
+      }
+    },
+    "fg": {
+      "$value": "#1d1d1f",
+      "$extensions": {
+        "maciek": {
+          "dark": "#f5f5f7"
+        }
+      }
+    },
+    "fg-muted": {
+      "$value": "#58585d",
+      "$extensions": {
+        "maciek": {
+          "dark": "#aeaeb2"
+        }
+      }
+    },
+    "fg-faint": {
+      "$value": "#86868b",
+      "$extensions": {
+        "maciek": {
+          "dark": "#8e8e93"
+        }
+      }
+    },
+    "border": {
+      "$value": "#d2d2d7",
+      "$extensions": {
+        "maciek": {
+          "dark": "#38383a"
+        }
+      }
+    },
+    "border-strong": {
+      "$value": "#86868b",
+      "$extensions": {
+        "maciek": {
+          "dark": "#8e8e93"
+        }
+      }
+    },
+    "brand": {
+      "$value": "#0071e3",
+      "$extensions": {
+        "maciek": {
+          "dark": "#0071e3"
+        }
+      }
+    },
+    "brand-soft": {
+      "$value": "#e5f1fd",
+      "$extensions": {
+        "maciek": {
+          "dark": "#0b2a4a"
+        }
+      }
+    },
+    "brand-ink": {
+      "$value": "#004a99",
+      "$extensions": {
+        "maciek": {
+          "dark": "#8cc4ff"
+        }
+      }
+    },
+    "on-brand": {
+      "$value": "#ffffff",
+      "$extensions": {
+        "maciek": {
+          "dark": "#ffffff"
+        }
+      }
+    },
+    "focus": {
+      "$value": "#0071e3",
+      "$extensions": {
+        "maciek": {
+          "dark": "#409cff"
+        }
+      }
+    },
+    "overlay": {
+      "$value": "#ffffffb8",
+      "$extensions": {
+        "maciek": {
+          "dark": "#1c1c1eb8"
+        }
+      }
+    },
+    "warning": {
+      "$value": "#9a5b00",
+      "$extensions": {
+        "maciek": {
+          "dark": "#ffb86b"
+        }
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "full": {
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      }
+    },
+    "control": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "control-lg": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "xl": {
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "sm": {
+      "$value": [
+        {
+          "color": "#0000000f",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "#0000000a",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 6,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "maciek": {
+          "dark": [
+            {
+              "color": "#00000066",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 1,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 2,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              }
+            },
+            {
+              "color": "#ffffff14",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 0,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 0,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 1,
+                "unit": "px"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "md": {
+      "$value": [
+        {
+          "color": "#0000000f",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "#00000014",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 4,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 12,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "#0000000d",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 8,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 24,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "maciek": {
+          "dark": [
+            {
+              "color": "#00000080",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 1,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 2,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              }
+            },
+            {
+              "color": "#00000066",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 8,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 24,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              }
+            },
+            {
+              "color": "#ffffff14",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 0,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 0,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 1,
+                "unit": "px"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "lg": {
+      "$value": [
+        {
+          "color": "#0000000f",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 4,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "#0000001f",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 12,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 32,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": "#00000014",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 24,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 64,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "maciek": {
+          "dark": [
+            {
+              "color": "#00000099",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 2,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 4,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              }
+            },
+            {
+              "color": "#00000099",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 16,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 40,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              }
+            },
+            {
+              "color": "#ffffff1f",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 0,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 0,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 1,
+                "unit": "px"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "inset": {
+      "$value": [
+        {
+          "color": "#0000001a",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "inset": true
+        }
+      ],
+      "$extensions": {
+        "maciek": {
+          "dark": [
+            {
+              "color": "#00000099",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 1,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 3,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              },
+              "inset": true
+            }
+          ]
+        }
+      }
+    },
+    "glow": {
+      "$value": [
+        {
+          "color": "#0071e366",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 0,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 12,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      ],
+      "$extensions": {
+        "maciek": {
+          "dark": [
+            {
+              "color": "#409cff66",
+              "offsetX": {
+                "value": 0,
+                "unit": "px"
+              },
+              "offsetY": {
+                "value": 0,
+                "unit": "px"
+              },
+              "blur": {
+                "value": 12,
+                "unit": "px"
+              },
+              "spread": {
+                "value": 0,
+                "unit": "px"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "blur": {
+    "$type": "dimension",
+    "surface": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "overlay": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    }
+  },
+  "font": {
+    "$type": "fontFamily",
+    "sans": {
+      "$value": [
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "SF Pro Text",
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "mono": {
+      "$value": [
+        "SF Mono",
+        "ui-monospace",
+        "Menlo",
+        "monospace"
+      ]
+    },
+    "display": {
+      "$value": [
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "SF Pro Display",
+        "Inter",
+        "system-ui",
+        "sans-serif"
+      ]
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": {
+        "value": 120,
+        "unit": "ms"
+      }
+    },
+    "base": {
+      "$value": {
+        "value": 200,
+        "unit": "ms"
+      }
+    },
+    "slow": {
+      "$value": {
+        "value": 360,
+        "unit": "ms"
+      }
+    }
+  },
+  "ease": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": [
+        0.32,
+        0.72,
+        0,
+        1
+      ]
+    }
+  },
+  "spring": {
+    "$type": "number",
+    "stiffness": {
+      "$value": 400
+    },
+    "damping": {
+      "$value": 30
+    },
+    "mass": {
+      "$value": 1
+    }
+  },
+  "gradient": {
+    "$type": "gradient",
+    "accent": {
+      "$value": {
+        "angle": 135,
+        "stops": [
+          {
+            "color": "#0071e3",
+            "position": 0
+          },
+          {
+            "color": "#5ac8fa",
+            "position": 1
+          }
+        ]
+      },
+      "$extensions": {
+        "maciek": {
+          "dark": {
+            "angle": 135,
+            "stops": [
+              {
+                "color": "#0a84ff",
+                "position": 0
+              },
+              {
+                "color": "#64d2ff",
+                "position": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    "edge": {
+      "$value": {
+        "angle": 135,
+        "stops": [
+          {
+            "color": "#ff6a3d",
+            "position": 0
+          },
+          {
+            "color": "#af52de",
+            "position": 0.55
+          },
+          {
+            "color": "#0071e3",
+            "position": 1
+          }
+        ]
+      },
+      "$extensions": {
+        "maciek": {
+          "dark": {
+            "angle": 135,
+            "stops": [
+              {
+                "color": "#ff8a6b",
+                "position": 0
+              },
+              {
+                "color": "#bf5af2",
+                "position": 0.55
+              },
+              {
+                "color": "#0a84ff",
+                "position": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
